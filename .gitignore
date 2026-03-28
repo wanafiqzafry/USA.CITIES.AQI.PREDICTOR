@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+aqi_frontend/node_modules/
+aqi_node_backend/node_modules/
+
+# python
+aqi_ml_service/aqi_env/
+aqi_ml_service/__pycache__/
+**/__pycache__/
+*.pyc
+
+# env files
+.env
+*.env
+!.env.example
+
+# build output
+build/
+dist/
+
+# OS/editor
+.DS_Store
+desktop.ini
